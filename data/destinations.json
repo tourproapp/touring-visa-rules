@@ -1,0 +1,1818 @@
+{
+  "lastReviewed": "2026-11-02",
+  "data": [
+    {
+      "id": "us",
+      "name": "United States",
+      "sources": [
+        {
+          "label": "U.S. Department of State: temporary worker visas",
+          "url": "https://travel.state.gov/content/travel/en/us-visas/employment/temporary-worker-visas.html"
+        },
+        {
+          "label": "USCIS: O and P categories for artists and entertainers",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid shows need a work visa, full stop",
+        "summary": "The US does not allow visitor entry (ESTA or a B-1/B-2 visa) to cover paid performances. Touring artists use petition-based categories: O-1B for individuals with extraordinary ability, P-1B for internationally recognized groups, P-2 for reciprocal exchange programs, or P-3 for culturally unique acts. A US employer, agent, or promoter files the USCIS petition first, and the visa or admission follows that approval.",
+        "points": [
+          "O-1B is for solo artists and band leaders with evidence of extraordinary ability (press, chart history, notable credits).",
+          "P-1B is for members of an internationally recognized group performing together.",
+          "P-2 covers reciprocal exchange programs, the common one being the AFM/CFM exchange for Canadian musicians.",
+          "P-3 covers performers in culturally unique programs.",
+          "B-1/B-2 or ESTA covers meetings, promo, and conferences, not paid shows; even unpaid showcases at ticketed events are a known border flashpoint.",
+          "The USCIS petition comes before the consular visa or border admission, so start months ahead of the first date."
+        ],
+        "crewNote": "Essential support staff travel on the companion categories: O-2 for O-1 support personnel and P-1S/P-2S/P-3S for essential P-visa crew. File them in the same petition cycle; crew cannot enter as visitors to work the shows."
+      },
+      "overrides": {
+        "us": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        },
+        "ca": {
+          "verdict": "work_authorization",
+          "headline": "Petition still required, but no consular visa step",
+          "summary": "Canadian citizens still need an approved USCIS petition to perform paid shows in the US, but skip the consular visa appointment: the approval is presented at the border or airport. The P-2 reciprocal exchange run by the American Federation of Musicians and the Canadian Federation of Musicians is the standard route for working Canadian bands.",
+          "points": [
+            "P-2 via the AFM/CFM reciprocal exchange is the usual classification for Canadian musicians on tour.",
+            "No consular visa is needed: the approved petition is shown to CBP at entry.",
+            "O-1B and P-1B work the same way for Canadians as for other nationalities.",
+            "B-1 entry covers meetings and promo only, never a paid performance."
+          ],
+          "crewNote": "Canadian crew need the matching support classification (O-2 or a P-support category) filed with the petition; they cannot cross as visitors to work a paid show."
+        }
+      }
+    },
+    {
+      "id": "ca",
+      "name": "Canada",
+      "sources": [
+        {
+          "label": "IRCC: working without a permit, performing artists",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/work-without-permit/arts.html"
+        },
+        {
+          "label": "Justice Laws: Immigration and Refugee Protection Regulations, s.186",
+          "url": "https://www.laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-186.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Most gigs are work-permit exempt, bars and clubs included",
+        "summary": "Under Canada’s International Mobility Program (Immigration and Refugee Protection Regulations s.186(g)), foreign performing artists and their essential crew can play time-limited engagements without a work permit. Since 2014 that covers bars, restaurants, and similar venues too. The main carve-outs are film, TV, and broadcast work, Canadian-based productions, and gigs where you are an employee of the contracting organization.",
+        "points": [
+          "The exemption covers the act and its essential crew on a foreign-based production, for a time-limited engagement.",
+          "It does not cover film, TV, or radio production work, or being employed by the Canadian promoter or venue.",
+          "Work-permit exempt is not entry exempt: you may still need an eTA or visitor visa to get in, depending on citizenship.",
+          "Carry contracts and the itinerary; the border officer makes the call on entry."
+        ]
+      },
+      "overrides": {
+        "ca": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        },
+        "us": {
+          "verdict": "permit_free_gigs",
+          "headline": "Most gigs are work-permit exempt, and no eTA for Americans",
+          "summary": "US citizens get the friendliest version of Canada’s rules: the s.186(g) exemption covers foreign performing artists and essential crew for time-limited engagements (bars and restaurants included), and Americans need only a valid passport at the border, no eTA or visa. The carve-outs still apply: no film/TV/radio production work and no employment relationship with the contracting venue or promoter.",
+          "points": [
+            "US citizens need only a passport; no eTA or visitor visa applies.",
+            "The exemption covers the act and its essential crew for a time-limited engagement.",
+            "Film, TV, and broadcast work, Canadian-based productions, and employed relationships still need permits.",
+            "Carry contracts and the itinerary; the border officer makes the call on entry."
+          ]
+        }
+      }
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "sources": [
+        {
+          "label": "GOV.UK: permitted paid engagements as a Standard Visitor",
+          "url": "https://www.gov.uk/standard-visitor/paid-engagement-event"
+        },
+        {
+          "label": "GOV.UK: Temporary Work, Creative Worker visa",
+          "url": "https://www.gov.uk/creative-worker-visa"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Short paid gigs can ride the visitor route; tours need sponsorship",
+        "summary": "The UK lets a visiting professional do one permitted paid engagement (PPE) inside Standard Visitor rules: a pre-arranged paid performance for a UK organization, completed within one month of arrival. Visa-exempt nationalities do not apply for a visa in advance but do need a written invitation, and most now need a UK ETA before travel. Tours and longer engagements use the Temporary Work, Creative Worker route with a certificate of sponsorship from a licensed UK sponsor; eligible non-visa nationals working under three months can use the Creative Worker concession with just the certificate.",
+        "points": [
+          "PPE: invited by a UK organization, agreed in writing before travel, and finished within one month of arrival.",
+          "Creative Worker visa: certificate of sponsorship from a licensed UK sponsor, covering tours and longer runs.",
+          "Creative Worker concession: non-visa nationals working under three months may enter on the sponsorship certificate without applying for the visa itself.",
+          "A plain Standard Visitor entry covers promo, meetings, and unpaid showcases, not paid shows.",
+          "Most visa-exempt visitors now need a UK ETA (a low-cost online authorization) before boarding, including when entering for a PPE."
+        ],
+        "crewNote": "Crew generally cannot use the PPE route for technical work. Touring crew are normally treated as creative workers, so they belong on the sponsor’s certificate of sponsorship for the engagement."
+      },
+      "overrides": {
+        "uk": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "ie",
+      "name": "Ireland",
+      "note": "EU member, but not in the Schengen zone",
+      "sources": [
+        {
+          "label": "Irish Immigration: performance or tournament permission",
+          "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-options-for-working-in-ireland/coming-to-work-for-less-than-90-days/performance-tournament-visa/"
+        },
+        {
+          "label": "Irish Immigration: Atypical Working Scheme",
+          "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/atypical-working-scheme/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Paid gigs up to 14 days use a performance permission",
+        "summary": "Ireland is in the EU but outside Schengen. Visa-exempt nationals (the US, Canada, Australia, New Zealand, Japan and others) can visit for up to 90 days, and a paid performance or event lasting 14 days or less is covered by the performance or tournament route: visa-required nationalities apply for the short-stay visa in advance, while visa-exempt travellers request the equivalent permission at the border with the contract and invitation in hand. Longer runs or repeat paid visits go through the Atypical Working Scheme.",
+        "points": [
+          "Up to 14 days: the performance/tournament permission covers a paid show or event; carry the contract and invitation.",
+          "Over 14 days, or a second paid engagement inside 90 days: apply under the Atypical Working Scheme before travel.",
+          "Visa-required nationalities apply for the short-stay Performance or Tournament visa; visa-exempt travellers get the same permission assessed at the border.",
+          "Ireland is not Schengen: Dublin dates do not spend your 90/180 Schengen allowance, and vice versa."
+        ],
+        "crewNote": "Cover essential crew in the same paperwork as the performers: named in the contract presented at the border, or included in the Atypical Working Scheme applications for longer engagements."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        },
+        "uk": {
+          "verdict": "free_movement",
+          "headline": "Common Travel Area: live and work freely",
+          "summary": "The Common Travel Area predates the EU and survives Brexit: UK citizens can live and work in Ireland without a visa or permit, including paid performances.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "fr",
+      "name": "France",
+      "sources": [
+        {
+          "label": "Service-Public.fr: work authorization rules for foreign workers",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35602?lang=en"
+        },
+        {
+          "label": "Code du travail, article L.5221-2-1 (official Labour Code portal)",
+          "url": "https://code.travail.gouv.fr/code-du-travail/l5221-2-1"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Gigs of three months or less are work-permit exempt",
+        "summary": "France waives the work authorization for foreign artists on salaried engagements of three months or less in listed fields, which include cultural and artistic events and live, audiovisual and music productions. The same exemption covers the technical staff working on the production. Visa-exempt passports enter on the Schengen short stay and perform under the exemption; longer engagements or a local hire outside the exempt fields need a standard work authorization.",
+        "points": [
+          "The exemption applies to engagements of three months or less in cultural, artistic and live-performance production, including the technical crew on the show.",
+          "For posted (salaried) workers, the employer on the French side files a posting declaration online through the SIPSI service before work starts.",
+          "Visa-exempt nationalities use the normal Schengen short stay; visa-required nationalities need a short-stay visa but keep the work-permit exemption.",
+          "Runs beyond three months, or work outside the exempt categories, need a work authorization obtained before starting."
+        ],
+        "crewNote": "The exemption expressly covers technical staff on the production, so touring crew ride the same status as the performers; posted crew should be named in the employer’s pre-work declaration."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "de",
+      "name": "Germany",
+      "sources": [
+        {
+          "label": "Employment Ordinance (BeschV), section 22: guest performances",
+          "url": "https://www.gesetze-im-internet.de/beschv_2013/__22.html"
+        },
+        {
+          "label": "Make it in Germany: special regulations for artists",
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/artists"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Guest performances up to 90 days need no work permit",
+        "summary": "Germany’s Employment Ordinance waives the work-authorization approval for foreign artists engaged on guest performances, festivals, and music and cultural events, provided the activity totals no more than 90 days within twelve months. Performances of special artistic value fit the same frame and their support staff are expressly included, and a separate rule covers one-off day engagements. Visa-exempt passports combine the exemption with the Schengen visa-free short stay.",
+        "points": [
+          "Guest performances (Gastspiele) and engagements at festivals or music and culture days are exempt for up to 90 days within twelve months.",
+          "Performances of special artistic value are exempt under the same 90-day limit, with the act’s support staff included.",
+          "A further exemption covers standalone day engagements totalling up to 15 days a year.",
+          "The 90-day ceiling counts all exempt work in Germany across the twelve months, however many tours are involved.",
+          "Longer engagements or local employment need a visa approved by the Federal Employment Agency, arranged through the German mission."
+        ],
+        "crewNote": "Support staff accompanying a qualifying performance are covered by the exemption; keep crew inside the posted production so the same guest-performance frame applies to them."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "es",
+      "name": "Spain",
+      "sources": [
+        {
+          "label": "BOE: immigration regulation (RD 1155/2024), consolidated text",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: consular services and visas",
+          "url": "https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Live gigs now need a Spanish work authorization",
+        "summary": "Spain removed its short-gig artist exemption when the rewritten immigration regulation took effect in 2025, so a paid live performance generally needs a work authorization arranged in advance, even for visa-exempt passports. The remaining permit-free lane covers audiovisual-sector work for stays under 90 days. The Spanish promoter or employer drives the paperwork, so build the authorization into the tour timeline.",
+        "points": [
+          "A paid concert or festival set now typically needs a work authorization whatever the passport; the old short-gig exemption is gone.",
+          "Audiovisual productions (recording, broadcast, film) still have a permit-free route for stays under 90 days.",
+          "Visa-exempt status covers entry only; it does not authorize a paid performance.",
+          "The Spanish promoter, venue or employer initiates the authorization; do not treat the show as a tourist trip."
+        ],
+        "crewNote": "The audiovisual exception covers technicians and artists working in that sector; for live shows, expect crew to need the same advance authorization as the performers."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "it",
+      "name": "Italy",
+      "sources": [
+        {
+          "label": "Ministry of Labour: special entry cases for foreign workers",
+          "url": "https://cliclavoro.gov.it/focus-on/stranieri-in-italia/lavoratori-extra-ue/casi-particolari-di-ingresso?language_content_entity=en"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: Il visto per l’Italia portal",
+          "url": "https://vistoperitalia.esteri.it/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid shows need a nulla osta work clearance",
+        "summary": "Italy does not give touring acts a short-gig exemption: performing for pay needs an employer-side work clearance (nulla osta) under the entertainment special cases of immigration law, issued outside the annual entry quota, or a self-employment work visa for independent artists on engagements under 90 days. A visa-exempt short stay covers tourism, meetings and promo only.",
+        "points": [
+          "Artists and technical staff for concerts, opera, theatre and ballet are hired through the dedicated entertainment route: the Italian employer obtains the nulla osta, then the worker applies for the work visa.",
+          "Self-employed artists on engagements under 90 days use a self-employment work visa tied to the specific Italian producer or client.",
+          "The entertainment categories sit outside Italy’s annual entry quotas, but the clearance itself is still mandatory.",
+          "A visa-exempt short stay covers meetings and promo, not a paid performance."
+        ],
+        "crewNote": "Technical staff share the same entertainment categories as the performers, so fold crew into the Italian employer’s nulla osta application rather than travelling on visitor status."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "nl",
+      "name": "Netherlands",
+      "sources": [
+        {
+          "label": "UWV: when no work permit is needed (artists and short stays)",
+          "url": "https://www.uwv.nl/nl/werkvergunning/wanneer-geen-werkvergunning"
+        },
+        {
+          "label": "IND: work and residence permits",
+          "url": "https://ind.nl/en/work"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Gigs up to six weeks need no work permit",
+        "summary": "The Netherlands exempts foreign artists coming to perform from the work permit (TWV) when the engagement runs no more than six consecutive weeks within a thirteen-week period, and the act’s regular companions are covered too. Past that window the inviting Dutch organization applies for a TWV up to 90 days, or a combined single permit for longer stays.",
+        "points": [
+          "The exemption covers performing artists for a maximum of six consecutive weeks inside any thirteen-week period.",
+          "Regular companions travelling with the production can ride the same exemption.",
+          "Engagements beyond the exempt window up to 90 days need a TWV applied for by the Dutch organizer.",
+          "Visa-exempt passports still enter on the Schengen short stay; visa-required nationalities need a Schengen visa but keep the work-permit exemption."
+        ],
+        "crewNote": "Regular touring companions of the artist are covered by the same six-week exemption; locally hired or longer-engagement crew can fall under the permit rules instead."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "be",
+      "name": "Belgium",
+      "sources": [
+        {
+          "label": "Brussels Economy and Employment: artist work authorisation",
+          "url": "https://economy-employment.brussels/authorisation-work-artist"
+        },
+        {
+          "label": "Flanders: employing a foreign performing artist",
+          "url": "https://www.vlaanderen.be/en/working-enterprise-and-investment/working/employing-a-foreigner-in-flanders/categories/performing-artist"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Work permit is the rule; top-tier acts exempt",
+        "summary": "Belgium exempts only internationally renowned performing artists and the professionals their show requires, for a Belgian stay of up to 21 days per quarter. Everyone else needs a work authorization for a paid show: for up to 90 days it is granted by the region where the work happens, and beyond 90 days a single permit applies. Employment permits are regionalized across Flanders, Brussels and Wallonia, so check the authority for the venue’s region.",
+        "points": [
+          "Internationally renowned artists: exempt from the work authorization and the Limosa posting declaration for up to 21 days per quarter.",
+          "Other paid performances of up to 90 days need a work authorization granted by the competent region.",
+          "Over 90 days, or back-to-back engagements that add up past it, the single-permit route applies.",
+          "Visa-required nationalities also need the matching Schengen or national visa on top of the authorization."
+        ],
+        "crewNote": "The renowned-artist exemption extends to the professionals the performance requires; otherwise technical crew should be covered by the same regional work authorization as the artists."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "at",
+      "name": "Austria",
+      "sources": [
+        {
+          "label": "Austrian migration portal: artists",
+          "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/artists/"
+        },
+        {
+          "label": "WKO (Austrian Economic Chamber): employing foreign artists",
+          "url": "https://www.wko.at/arbeitsrecht/beschaeftigung-auslaendischer-kuenstler"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Short artistic engagements are exempt with a filing",
+        "summary": "Austria waives the employment permit (Beschäftigungsbewilligung) for musicians, concert and stage artists and other listed show-business professions engaged by an Austrian organizer for a one-day appearance or for up to eight weeks inside a single artistic production. The organizer simply notifies the regional AMS office by the day work starts. Longer engagements, or employment outside those frames, need the full permit.",
+        "points": [
+          "The exemption covers musicians and concert, stage, circus, film, radio and TV professionals.",
+          "It applies to a one-day engagement, or up to eight weeks within one continuous artistic production.",
+          "The Austrian organizer files a notification with the regional AMS office no later than the first day of work; no permit decision is needed first.",
+          "Self-employed artists sit outside the employment-permit system, though entry and visa rules still apply.",
+          "Engagements beyond the exempt frames need a Beschäftigungsbewilligung, and stays over six months a residence title for artists."
+        ],
+        "crewNote": "The exemption is defined by profession and covers the listed artistic and production roles; tour staff outside those categories should be confirmed with the Austrian organizer before travel."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "name": "Portugal",
+      "sources": [
+        {
+          "label": "gov.pt: visas for artistic activity and show workers",
+          "url": "https://www.gov.pt/pt/servicos/pedir-um-visto-de-residencia-ou-estada-temporaria-para-o-exercicio-de-atividade-profissional-de-espetaculos"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: visas portal",
+          "url": "https://vistos.mne.gov.pt/en/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Paid gigs under 90 days ride the visa-free short stay",
+        "summary": "Portugal treats a short paid performance as covered by the Schengen short stay for visa-exempt passports, provided the artist is not employed by a Portuguese entity or paid through a Portuguese account. Longer engagements use the temporary-stay visa for artistic activity, which covers performers and show-company workers for up to a year. Confirm the setup with the promoter, because a local employment relationship flips the answer.",
+        "points": [
+          "Visa-exempt passports typically perform for up to 90 days without a work visa when engaged by a foreign promoter or entity.",
+          "Being employed by a Portuguese company and paid locally changes the route to a work-linked visa.",
+          "Beyond 90 days, the temporary-stay visa for artistic activity covers performers and their show’s workers for up to a year.",
+          "Keep the contract and itinerary handy at the border; the entry stamp does the work the permit would elsewhere."
+        ],
+        "crewNote": "Show-company workers are named in the same artistic-activity visa framework as performers, so for longer engagements fold crew into the promoter’s paperwork rather than relying on the short stay."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "se",
+      "name": "Sweden",
+      "sources": [
+        {
+          "label": "Migrationsverket: work permits for artists",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/artists.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Guest performances up to 14 days are permit-free",
+        "summary": "Sweden exempts visiting artists, their technicians, and tour personnel from the work permit requirement when they are invited by an organiser on the Migration Agency’s list of established organisers, for a maximum of 14 days in a twelve-month period. Longer stays, or engagements booked through an organiser that is not on the list, need a work permit applied for before travel.",
+        "points": [
+          "The exemption covers up to 14 days of work in a twelve-month period when the inviting organiser is on Migrationsverket’s list of established organisers.",
+          "Most major Swedish promoters, festivals, and institutions are on the list; the Swedish booker can confirm their status.",
+          "Artists performing on their own account, with a business registered abroad and no Swedish employer, generally do not need a work permit either.",
+          "Engagements longer than 14 days, or those with an unlisted organiser, need a work permit approved before the artist travels.",
+          "Visa-required nationalities still need a Schengen entry visa; the exemption removes the work permit, not the visa requirement."
+        ],
+        "crewNote": "Technicians and other tour personnel travelling with the act are inside the same 14-day exemption when the organiser is established, so crew do not need their own permits for covered dates."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "dk",
+      "name": "Denmark",
+      "sources": [
+        {
+          "label": "SIRI: exemption from the work permit requirement",
+          "url": "https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Exemption-from-the-requirement-of-a-work-permit"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Short appearances at significant public events are exempt",
+        "summary": "Denmark exempts artists, musicians, and performers who are of major significance to a significant artistic event, normally one lasting less than 14 days, including a stop on a tour. The event must be open to the public, so a ticketed concert or festival slot typically qualifies while a private function does not, and SIRI assesses the significance test case by case. Necessary accompanying staff are covered by the same exemption; engagements beyond a short guest appearance need a residence and work permit from SIRI.",
+        "points": [
+          "The artist must be the focal point or a major significance of the event, and the event must be open to the public.",
+          "The exemption normally covers events of less than 14 days; a one-off concert or a festival date is the typical case.",
+          "Events that are not open to the public, such as private or closed functions, fall outside the exemption.",
+          "Anything longer or recurring needs a residence and work permit applied for through SIRI before the work starts.",
+          "Visa-required nationalities may also need a short-stay visa; being exempt from the work permit does not remove the visa requirement."
+        ],
+        "crewNote": "Staff who normally travel with the artist, such as tour managers and sound and light crew, are covered by the same exemption. Staff the organiser would normally supply, like security or local stagehands, are not."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "fi",
+      "name": "Finland",
+      "sources": [
+        {
+          "label": "Finnish Immigration Service: working without a residence permit",
+          "url": "https://migri.fi/en/work-without-residence-permit"
+        },
+        {
+          "label": "Enter Finland: work and residence permits portal",
+          "url": "https://enterfinland.fi/eServices/info/workpermit"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Invited artists can work up to 90 days permit-free",
+        "summary": "Finland lets a professional artist work for up to 90 days without a residence permit, as long as the stay itself is legal (visa-free or on a visa) and the artist has been invited or has signed a contract for the work. Members of an assistance or support team for such a person are covered too. Anything beyond 90 days needs a residence permit for work in culture or the arts.",
+        "points": [
+          "Up to 90 days of work is permit-free for professional artists who have an invitation or a signed contract in Finland.",
+          "The stay must still be legal, meaning visa-free entry or a valid visa; the exemption only covers the right to work.",
+          "Work beyond 90 days needs a residence permit for work in the field of culture or arts, applied for before arrival.",
+          "Supporting roles such as interpreters, experts, and support team members are covered under the same 90-day rule."
+        ],
+        "crewNote": "Members of an assistance or support team travelling with a professional artist are covered by the same 90-day exemption, so core crew do not need their own permits for short Finnish dates."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "no",
+      "name": "Norway",
+      "sources": [
+        {
+          "label": "UDI: working in Norway for 14 days without a residence permit",
+          "url": "https://www.udi.no/en/word-definitions/people-who-can-work-in-norway-for-14-days-without-a-residence-permit/"
+        },
+        {
+          "label": "UDI: artists, musicians and performers",
+          "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Up to 14 performance days a year, no permit needed",
+        "summary": "Norway exempts performers, artists, musicians, and their necessary support staff from the residence permit requirement for concerts and performances totalling a maximum of 14 days per calendar year. The artist or the client must notify the police in writing before entering Norway. Engagements beyond 14 days a year need a residence permit as an artist or performer, applied for in advance.",
+        "points": [
+          "The exemption covers a total of 14 days of performances in a calendar year; days spent rehearsing do not count toward the limit.",
+          "Written notification to the Norwegian police is required before entry; the promoter or the artist files it.",
+          "The main purpose of the stay must be presenting culture, such as music, dance, or theatre.",
+          "More than 14 performance days in a year needs a residence permit; applications are filed with UDI before travel.",
+          "Visa-required nationalities should also check whether a visitor visa is needed for entry itself."
+        ],
+        "crewNote": "Necessary support staff such as technicians and tour managers are covered by the same 14-day exemption and should be named in the written notification to the police."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        },
+        "uk": {
+          "verdict": "permit_free_gigs",
+          "headline": "UK acts get 90 days when not locally employed",
+          "summary": "British musicians, artists and their support staff who do not have an employer in Norway do not need a residence permit to perform for up to 90 days in a 180-day period, still with written notification to the police before entry. An act employed by a Norwegian client falls back to the 14-day rule and the usual permit route.",
+          "points": [
+            "The 90-day window covers performances, competitions and rehearsals when there is no Norwegian employer.",
+            "Written notification to the police is still required before entry.",
+            "A Norwegian employer or client hiring the act directly means the 14-day exemption and residence permit rules apply instead."
+          ]
+        }
+      }
+    },
+    {
+      "id": "is",
+      "name": "Iceland",
+      "sources": [
+        {
+          "label": "Iceland: short-term stay rights and work exemptions",
+          "url": "https://island.is/en/short-term-residence-permit/rights-and-obligations"
+        },
+        {
+          "label": "Iceland: apply for a work permit",
+          "url": "https://island.is/en/apply-for-a-work-permit"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Permit-free up to 90 days a year, with a catch",
+        "summary": "Iceland exempts foreign artists from the work permit requirement for up to 90 days of work per calendar year, but a notification must be filed with the Directorate of Labour (Vinnumálastofnun) no later than the day the work starts, for each engagement. The exemption does not cover musicians employed to perform in restaurants, and anything beyond the exempt categories needs a work permit the employer applies for alongside a residence permit.",
+        "points": [
+          "Artists are exempt from the work permit requirement for up to 90 days of work per calendar year.",
+          "A notification must be submitted to the Directorate of Labour no later than the day work begins, and a separate one for each engagement; without it the exemption does not apply.",
+          "Musicians employed to perform in restaurants are excluded from the exemption.",
+          "Work outside the exempt categories needs a temporary work permit, applied for with the employer before starting.",
+          "Visa-required nationalities still need a Schengen visa for entry; the exemption concerns only the permit."
+        ],
+        "crewNote": "The Icelandic exemption names artists rather than production staff, so it is not clearly established that technicians and tour crew are covered; check with the Directorate of Immigration before relying on it for crew."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "ch",
+      "name": "Switzerland",
+      "sources": [
+        {
+          "label": "SEM: notification procedure for short-term work",
+          "url": "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/meldeverfahren.html"
+        },
+        {
+          "label": "SEM: working in Switzerland (non-EU/EFTA factsheet)",
+          "url": "https://www.sem.admin.ch/dam/sem/en/data/arbeit/drittstaaten/arbeiten-in-ch-e.pdf"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Eight days a year permit-free; more needs authorization",
+        "summary": "Switzerland allows a foreign-based act to provide a service in the country for up to 8 days per calendar year with no permit and no notification, which typically covers a one-off gig or a short festival run-in. Beyond eight days, or where a Swiss employer hires the artist directly, a cantonal work permit is required and non-EU/EFTA applications are quota-limited and discretionary. A visa for entry may still be needed depending on citizenship.",
+        "points": [
+          "Up to 8 days of service provision per calendar year is free of both permit and notification requirements.",
+          "The 8-day allowance counts per worker per year, so each member of the act uses up the same window.",
+          "The rule covers a foreign-based act performing in Switzerland; a Swiss employer hiring a non-EU/EFTA artist directly needs a cantonal permit from day one.",
+          "Engagements beyond 8 days require a cantonal work permit, which is admission-based and limited for third countries.",
+          "Visa-required nationalities may still need an entry visa even within the permit-free window."
+        ],
+        "crewNote": "Crew count toward the same 8-day annual allowance as the performers, so touring production staff should keep their Swiss working days inside that window or be covered by a cantonal permit."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement, with notification for short gigs",
+          "summary": "EU and EFTA citizens can live and work in Switzerland under the free-movement agreement, so paid performances are allowed without a visa or permit. For short engagements the notification procedure applies: an online notification is required once service provision exceeds 8 days in a calendar year, and stays under 90 working days per year are covered by it. Longer engagements or employment with a Swiss employer require registration or a permit from the canton.",
+          "points": [
+            "Service provision of up to 8 days per calendar year needs neither a permit nor notification.",
+            "Between 8 days and 90 working days per year, the employer or self-employed service provider files an online notification at least 8 days before work starts.",
+            "Work beyond the notification thresholds, or a local Swiss employment contract, requires a cantonal permit or registration."
+          ]
+        }
+      }
+    },
+    {
+      "id": "pl",
+      "name": "Poland",
+      "sources": [
+        {
+          "label": "EU Immigration Portal: working in Poland",
+          "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/international-service-provider-poland_en"
+        },
+        {
+          "label": "Office for Foreigners: work in Poland",
+          "url": "https://www.gov.pl/web/udsc-en/work"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Artistic services up to 30 days a year are exempt",
+        "summary": "Poland exempts foreigners who provide artistic services, individually or in groups, from the work permit requirement for up to 30 days in a calendar year, which typically covers concerts, festival slots, and short cultural engagements. Beyond 30 days, or for an employment relationship with a Polish entity, a work authorization must be arranged by the engaging party before the work starts.",
+        "points": [
+          "Providing artistic services for up to 30 days in a calendar year does not require a work permit.",
+          "The exemption covers solo artists and groups alike, so a band performing on the same engagement shares it.",
+          "Work beyond the 30-day annual limit, or an employment contract with a Polish entity, requires authorization arranged by the Polish engaging party.",
+          "Visa-required nationalities still need an entry visa; the exemption covers the right to work, not the stay itself."
+        ],
+        "crewNote": "The exemption is written around the artistic service rather than a named crew list, so technical staff should be confirmed with the Polish engaging party or the Office for Foreigners for anything beyond the performance itself."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "cz",
+      "name": "Czechia",
+      "sources": [
+        {
+          "label": "Ministry of the Interior: free access to the labour market",
+          "url": "https://ipc.gov.cz/en/life-in-the-czech-republic/free-access-to-the-labour-market/"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: employment of foreigners",
+          "url": "https://www.mzv.gov.cz/jnp/en/information_for_aliens/employment_of_foreigners.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Seven days at a stretch, 30 a year, permit-free",
+        "summary": "Czechia’s Employment Act exempts performing artists from work permits, employee cards, and Blue Cards when the work does not exceed 7 consecutive calendar days or 30 days in total per calendar year. A typical tour date or festival slot sits comfortably inside that. Longer engagements need an employee card or the relevant residence permit arranged through the Ministry of the Interior.",
+        "points": [
+          "No work permit is needed for a performing artist working up to 7 consecutive days, or 30 days in total per calendar year.",
+          "The engaging party generally notifies the Labour Office in writing on the first day of the exempt work.",
+          "Work beyond the exempt limits requires an employee card or long-stay permit applied for before the engagement.",
+          "Visa-required nationalities may also need a Schengen visa for the stay; the exemption covers the work itself."
+        ],
+        "crewNote": "The exemption is framed around the performing artist, so it is less clear whether technical crew are covered; for anything past a short guest slot, confirm the crew position with the Czech Labour Office."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "hu",
+      "name": "Hungary",
+      "sources": [
+        {
+          "label": "OIF: short-term employment of third-country nationals",
+          "url": "https://oif.gov.hu/factsheets/information-for-employers-regarding-the-short-term-employment-of-third-country-nationals-in-hungary"
+        },
+        {
+          "label": "Government Decree 445/2013 on employment authorization",
+          "url": "https://net.jogtar.hu/jogszabaly?docid=a1300445.kor"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Ten working days a year, permit-free",
+        "summary": "Hungary exempts artistic activities lasting no more than 10 working days per calendar year from the employment authorization requirement, which typically covers a guest performance, concert, or festival appearance. Longer artistic engagements, or ordinary employment, require a work permit obtained through the competent government office, and stays over 90 days follow the residence permit route.",
+        "points": [
+          "Artistic activities of up to 10 working days in a calendar year do not require an employment authorization.",
+          "The exemption is per calendar year, so a short tour stop usually fits; recurring or longer engagements need a permit.",
+          "Work beyond the exemption requires a work permit applied for through the competent county or Budapest government office.",
+          "Where the arrangement is a borderline case, the Hungarian partner should confirm with the competent authority whether a permit is needed.",
+          "Visa-required nationalities still need a Schengen visa for entry; the exemption concerns only the work authorization."
+        ],
+        "crewNote": "The exemption speaks of artistic activities rather than naming support staff, so technical crew accompanying the act should be confirmed with the Hungarian engaging party or government office."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "gr",
+      "name": "Greece",
+      "sources": [
+        {
+          "label": "Ministry of Foreign Affairs: visas and work entry rules",
+          "url": "https://www.mfa.gr/uk/en/services/visas/"
+        },
+        {
+          "label": "Ministry of Migration and Asylum",
+          "url": "https://migration.gov.gr/en/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid performances need a visa issued for work",
+        "summary": "Greece treats short paid artistic work as an activity that needs a visa even for nationalities that visit visa-free: creators such as musicians, singers, and performers are issued a uniform Schengen visa endorsed for work, valid for stays up to 90 days. Members of artistic groups on longer engagements can apply for a national long-stay visa. Applications run through the consular route before travel.",
+        "points": [
+          "A uniform Schengen visa for work covers creators such as musicians, singers, actors, and production members for engagements up to 90 days.",
+          "The application includes an employment or independent services contract, and dependent employment requires notification to the labour inspectorate.",
+          "Longer engagements and members of artistic groups use the national long-stay visa route.",
+          "Visa-free entry covers tourism and business meetings, not paid performances."
+        ],
+        "crewNote": "Accompanying production and audiovisual staff are treated the same way as the performers in Greece, so crew should be included in the same visa-for-work applications."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        },
+        "uk": {
+          "verdict": "conditional_entry",
+          "headline": "One performance is visa-free under a UK exemption",
+          "summary": "Under a bilateral arrangement Greece has renewed year to year, UK passport holders who are intellectual or artistic creators, together with the artists and audiovisual production members accompanying them, can enter for one performance, concert, or TV appearance without the work visa. Conditions apply: no dependent employment in Greece, the pay must not be provided in Greece, and work accident insurance must be held. The arrangement is time-limited and reviewed annually, so confirm with the Greek consular office that it still covers your dates; anything beyond a single performance needs the work visa.",
+          "points": [
+            "The exemption covers one performance, concert, or TV appearance per visit, not a run of shows.",
+            "Payment must not be provided in Greece, there must be no dependent employment in Greece, and the artist must be insured for work accidents in Greece.",
+            "It has been renewed on a reciprocity basis each year; check the current status with the Greek consulate before relying on it.",
+            "Tours, multiple dates, or locally paid engagements need the uniform Schengen visa for work like everyone else."
+          ],
+          "crewNote": "The artists and audiovisual production members accompanying a UK performer are inside the same single-performance exemption, subject to the same conditions."
+        }
+      }
+    },
+    {
+      "id": "hr",
+      "name": "Croatia",
+      "sources": [
+        {
+          "label": "MUP: work of third-country nationals",
+          "url": "https://mup.gov.hr/aliens-281621/stay-and-work/work-of-third-country-nationals/281663"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Gigs run on a work registration certificate, not a visa",
+        "summary": "Croatia lets artists and technical staff participating in opera, ballet, theatre, concert, and other cultural events work for up to 90 days in a calendar year on a work registration certificate, a lighter document issued through a police administration rather than a full stay-and-work permit. The certificate must be obtained before the work starts, and anything outside the listed categories or beyond the annual limit needs a stay-and-work permit.",
+        "points": [
+          "The work registration certificate covers artists and technical staff for cultural events for up to 90 days in a calendar year.",
+          "The certificate is issued through a police administration or police station; the Croatian host or the artist applies before work begins.",
+          "Activities outside the certificate categories, or work beyond the annual limit, require a stay-and-work permit.",
+          "Visa-required nationalities still need the appropriate visa for entry; the certificate covers the work side."
+        ],
+        "crewNote": "Technical staff for concerts and other cultural events are expressly covered by the same certificate, so fold crew into the same application rather than treating them separately."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "ee",
+      "name": "Estonia",
+      "sources": [
+        {
+          "label": "Police and Border Guard Board: working in Estonia",
+          "url": "https://www.politsei.ee/en/instructions/working-in-estonia"
+        },
+        {
+          "label": "Police and Border Guard Board: short-term employment registration",
+          "url": "https://www.politsei.ee/en/instructions/working-in-estonia/registration-of-short-term-employment"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Five days unregistered; more needs employer registration",
+        "summary": "A legally staying foreigner can work in Estonia for up to 5 days within a 30-day period with no paperwork, which covers a typical one-off gig. Beyond that, work is allowed on the basis of short-term employment registration: an Estonian-registered employer, such as the promoter, registers the employment with the Police and Border Guard Board before the work starts, and visa-free nationals can then work on that basis for up to 365 days in a 455-day period.",
+        "points": [
+          "Work lasting up to 5 days within a 30-day period needs no registration at all, provided the stay is legal.",
+          "For anything longer, the Estonian engaging party registers short-term employment with the Police and Border Guard Board before work begins.",
+          "Creative workers are a recognised ground for short-term registration, and registration can cover up to 365 days in a 455-day period.",
+          "The artist cannot self-register; the Estonian employer or promoter files it.",
+          "Longer engagements or employment need a residence permit for employment."
+        ],
+        "crewNote": "Registration is per worker, so once a gig is beyond the 5-day window every member of the touring party who is working needs their own short-term employment registration filed by the engaging party."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "lv",
+      "name": "Latvia",
+      "sources": [
+        {
+          "label": "OCMA: visa with the right to employment",
+          "url": "https://www.pmlp.gov.lv/en/visa-right-employment"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Guest performances up to 14 days need no work right",
+        "summary": "Latvia does not require confirmation of the right to employment for creative or performing artists arriving for guest performances or guest concerts when the stay does not exceed 14 days, and the same covers administrative and technical staff involved in the performances. Work beyond a guest appearance of that length requires an employer-arranged invitation and a visa endorsed with the right to employment.",
+        "points": [
+          "Performers, musicians, singers, dancers, actors, and circus artists on guest performances are exempt when the stay is up to 14 days.",
+          "Administrative and technical staff involved in organising the performances are covered by the same exemption.",
+          "Beyond the exemption, the Latvian employer obtains an employment agency opinion and arranges an invitation, after which the artist applies for a visa endorsed with the right to work.",
+          "Visa-required nationalities still need the entry visa itself even for exempt guest performances."
+        ],
+        "crewNote": "Administrative and technical staff involved in the performances are inside the same 14-day exemption, so the touring party is covered together for short guest dates."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "lt",
+      "name": "Lithuania",
+      "sources": [
+        {
+          "label": "Migration Department: work and residence permit rules",
+          "url": "https://www.migracija.lt/-/foreigners-who-wish-to-work-in-lithuania-will-have-to-obtain-lithuanian-residence-permits.-exceptions-will-only-apply-in-certain-cases"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Performers are exempt from the work permit entirely",
+        "summary": "Lithuania exempts performers, meaning actors, singers, musicians, dancers, conductors, and similar, from the obligation to obtain a work permit when they come to engage in performers’ activities. Performers are also on the list of exceptions to the residence permit requirement that applies to short-term work, so a legally staying visiting artist can typically play engagements in Lithuania without a permit. Longer or continuing work uses a temporary residence permit issued on the basis of performer status.",
+        "points": [
+          "Performers arriving to carry out performers’ activities do not need a work permit.",
+          "Performers are also exempt from the temporary residence permit requirement for short-term work that otherwise applies to foreigners.",
+          "The exemption covers the performer role itself: actors, singers, musicians, dancers, conductors, and equivalent performers.",
+          "Continuing or longer-term work in Lithuania is arranged through a temporary residence permit issued on the basis of performer status.",
+          "Visa-required nationalities still need an entry visa; the exemption covers the work authorization side."
+        ],
+        "crewNote": "The exemption is defined around the performer, so whether accompanying technical crew qualify is not clearly established; confirm their position with the Migration Department before relying on it."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "schengen",
+      "name": "Schengen area",
+      "note": "one entry covering the border-free European zone; Ireland is separate",
+      "sources": [
+        {
+          "label": "European Union: short-stay rules and ETIAS status",
+          "url": "https://travel-europe.europa.eu/etias_en"
+        },
+        {
+          "label": "EU Immigration Portal: national work rules",
+          "url": "https://immigration-portal.ec.europa.eu/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Visa-free short stays, but work rules are set per country",
+        "summary": "Visa-exempt passports can move around the Schengen area for up to 90 days in any 180 for tourism and business. There is no Schengen-wide work permit: whether a paid gig is allowed without a national permit is decided country by country. Several states exempt short guest performances by visiting artists, others expect authorization, and a single routing can cross both kinds on the same day.",
+        "points": [
+          "The 90/180 clock counts the whole zone, not each country: days in France and Germany add together.",
+          "Work authorization is national law, so check every country on the routing, not just the port of entry.",
+          "Some members (Germany and France among them) allow certain short guest performances without a permit, each with its own conditions and day limits.",
+          "Longer engagements or local employment need a national work visa or permit from that specific country.",
+          "ETIAS, a low-cost online travel authorization rather than a visa, is launching for visa-exempt nationals; check the official ETIAS site for whether it applies to your dates."
+        ],
+        "crewNote": "Crew ride on the same national rules as the artists, but some countries’ exemptions cover only the performers. Check whether technicians and tour managers are included in each country on the routing."
+      },
+      "overrides": {
+        "eu": {
+          "verdict": "free_movement",
+          "headline": "Free movement: live and work freely",
+          "summary": "EU free-movement rights cover paid work, so a citizen of an EU member state can tour and perform here without a visa or work permit.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "mx",
+      "name": "Mexico",
+      "sources": [
+        {
+          "label": "Instituto Nacional de Migración (INM)",
+          "url": "https://www.gob.mx/inm"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Visitor entry does not cover paid shows; get an artist permit",
+        "summary": "Many nationalities (the US, Canada, UK, EU, Japan, Australia, New Zealand and others) can enter Mexico as visitors for up to 180 days, but paid performances need advance authorization. The standard route is the Visitante Artista o Deportista (artist or sportsperson visitor) entry permit, or a visitor visa with permission for paid activities, applied for by the Mexican promoter or employer at the INM before travel.",
+        "points": [
+          "The promoter or Mexican employer files the application with INM inside Mexico; you cannot self-apply at the border.",
+          "Once INM authorizes it, the visa or entry step is completed per the authorization instructions.",
+          "Playing a paid show on a plain FMM tourist entry risks refusal of entry or removal."
+        ],
+        "crewNote": "Crew should be named in the promoter’s INM application too; a tourist entry does not cover technicians working the shows."
+      }
+    },
+    {
+      "id": "br",
+      "name": "Brazil",
+      "sources": [
+        {
+          "label": "Brazilian consular service: artists and sportspersons visa (VITEM)",
+          "url": "https://www.gov.br/mre/pt-br/consulado-londres/visa-section/types-of-visa/temporary-visa-vitem/artists-and-sportspersons-vitem-xii"
+        },
+        {
+          "label": "Ministério da Justiça: artistic or sports activity work authorization",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/atividades-artisticas-ou-desportivas-com-contrato-por-prazo-determinado"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid shows need a temporary artist visa",
+        "summary": "Tourist entry does not cover paid performances in Brazil. Performing artists and sportspersons paid from a Brazilian source need the temporary visa for artists and sportspersons (VITEM), and the Brazilian sponsor or promoter must first get the work authorization approved inside Brazil before the consulate can issue the visa.",
+        "points": [
+          "The Brazilian sponsor, promoter, or employer secures the prior work authorization for the artistic activity before the visa application is lodged.",
+          "The artist visa category expressly covers assistants and technicians travelling with the act.",
+          "The visa is typically granted for short engagements and can be extended inside Brazil.",
+          "US, Canadian, and Australian passports now also need a visitor eVisa just for tourist entry; the artist visa is a separate layer for paid work.",
+          "Unpaid promo and meetings can ride a visitor entry, but a paid performance cannot."
+        ],
+        "crewNote": "The official guidance names assistants and technicians inside the artist visa category itself, so crew should be included in the sponsor’s authorization and the same visa applications."
+      }
+    },
+    {
+      "id": "ar",
+      "name": "Argentina",
+      "sources": [
+        {
+          "label": "Dirección Nacional de Migraciones: transitory paid-activity entry permit",
+          "url": "https://www.argentina.gob.ar/servicio/obtener-un-permiso-de-ingreso-transitorio-para-realizar-tareas-remuneradas-o-no-en"
+        },
+        {
+          "label": "Dirección Nacional de Migraciones: transitory entry categories",
+          "url": "https://www.argentina.gob.ar/migraciones/permiso-de-ingreso-transitorio"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "The promoter files a transitory work authorization first",
+        "summary": "Tourist entry does not cover paid artistic work in Argentina. The standard route for a foreign artist is a transitory entry authorization for remunerated artistic tasks, filed electronically with the Dirección Nacional de Migraciones by an Argentine sponsor registered in the RENURE sponsor registry. The authorization is issued before travel and shown on arrival; longer contracts use temporary residence as an artist or sportsperson.",
+        "points": [
+          "The Argentine promoter or producer must be registered in the RENURE sponsor registry to file the request.",
+          "The application goes through the TIE 24H online system before you travel.",
+          "The authorization covers remunerated artistic, technical, and professional tasks tied to the engagement.",
+          "Visa-required nationalities must also sort their entry visa; the work authorization does not replace it."
+        ],
+        "crewNote": "Technicians and touring staff should be named in the same RENURE filing as the performers; a plain tourist entry does not cover them either."
+      }
+    },
+    {
+      "id": "cl",
+      "name": "Chile",
+      "sources": [
+        {
+          "label": "Servicio Nacional de Migraciones: work authorization for transitory stays",
+          "url": "https://serviciomigraciones.cl/permanencia-transitoria/autorizacion-de-trabajo/"
+        },
+        {
+          "label": "Servicio Nacional de Migraciones: tourist entry rules",
+          "url": "https://serviciomigraciones.cl/permanencia-transitoria/subcategorias/turistas/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Visa-free entry, but paid shows need SERMIG approval",
+        "summary": "Most passports on a touring routing enter Chile visa-free as tourists, but tourist status expressly bars paid work. The exception built for artists is an online work authorization from the Servicio Nacional de Migraciones for members and staff of public shows, filed against a notarized contract or letter from the Chilean presenter. It can be requested before or after arrival, but it must be in place before the paid activity starts.",
+        "points": [
+          "The SERMIG work authorization is an online filing backed by a Chilean contract or notarized letter from the presenter.",
+          "It is designed for sporadic engagements: public show performers and staff, athletes, lecturers, and expert technicians.",
+          "SERMIG asks that it be filed no later than the business day before the paid activity; for a routed tour, file it well ahead.",
+          "The plain tourist Permanencia Transitoria covers promo and sightseeing, never a paid performance."
+        ],
+        "crewNote": "The authorization category is written for integrantes y personal de espectáculos públicos, so technicians and tour staff file their own SERMIG authorization rather than riding on the artist’s."
+      }
+    },
+    {
+      "id": "co",
+      "name": "Colombia",
+      "sources": [
+        {
+          "label": "Cancillería: visitor visa categories including events",
+          "url": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa"
+        },
+        {
+          "label": "Migración Colombia",
+          "url": "https://www.migracioncolombia.gov.co/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "A paid show needs the visitor visa for events",
+        "summary": "Visa-exempt passports can take part in Colombian events without any visa only while no payment is received in the country. Once a local promoter is paying for the performance, the artist needs a Visitante (V) visa applied for in advance, with the events category being the usual fit for a performer. The Colombian organizer backs the application with a letter describing the event, the artist, and who covers costs.",
+        "points": [
+          "The V events visa covers artists, athletes, organizers, and logistics staff for a named event.",
+          "Any work permission on a V visa is limited to the event, project, or entity it was granted for.",
+          "The visa-free event entry for exempt passports applies only when no salary or fee is paid in Colombia; a paid booking falls outside it.",
+          "Unpaid promo, showcases, and meetings can ride the visa-free entry; the paid show cannot."
+        ],
+        "crewNote": "Event logistics staff are named in the V events category, so crew belong in the organizer’s visa paperwork rather than entering as tourists."
+      }
+    },
+    {
+      "id": "pe",
+      "name": "Peru",
+      "sources": [
+        {
+          "label": "Superintendencia Nacional de Migraciones: temporary artist visa",
+          "url": "https://www.gob.pe/12916-solicitud-de-visa-temporal-segun-calidad-migratoria-solicitar-visa-temporal-para-artistas"
+        },
+        {
+          "label": "Superintendencia Nacional de Migraciones: temporary visa categories",
+          "url": "https://www.gob.pe/12830-solicitud-de-visa-temporal-segun-calidad-migratoria"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Promoters file for the artistic migratory status in advance",
+        "summary": "Peru runs paid foreign performances through a dedicated temporary artist status (calidad migratoria artística). The Peruvian promoter files the paperwork with Migraciones online before the artist travels, including the show contract registered with the labour ministry and a union pass from the relevant Peruvian performers’ union. Once approved, the temporary artist visa covers the act and its listed entourage for the run of shows.",
+        "points": [
+          "The Peruvian contracting company files with Migraciones before entry; artists cannot sort this at the border.",
+          "The file includes the artistic contract registered with the labour ministry and a union pass (pase intersindical) from the corresponding artists’ union.",
+          "The artistic status is granted for a defined short period and can cover multiple shows on the same filing.",
+          "Performing for pay on a plain tourist entry risks refusal; the status must be issued first."
+        ],
+        "crewNote": "The application asks for the promoter’s list of artists and entourage, so make sure every technician and touring staff member is named on it."
+      }
+    },
+    {
+      "id": "uy",
+      "name": "Uruguay",
+      "sources": [
+        {
+          "label": "IMPO: Ley 18.250, non-resident admission categories",
+          "url": "https://www.impo.com.uy/bases/leyes/18250-2008/36"
+        },
+        {
+          "label": "IMPO: migration categories and work rights",
+          "url": "https://www.impo.com.uy/migracion/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "permit_free_gigs",
+        "headline": "Show members enter under a named visitor category",
+        "summary": "Uruguay’s migration law admits members of public artistic and cultural shows as non-residents, so a touring artist on a visa-exempt passport can enter for the engagement without a work visa or advance permit. The compliance work sits with the promoter: withholding Uruguay’s non-resident income tax on the fee and handling venue and union paperwork. Seasonal engagements or an actual move use temporary residence under the artist category instead.",
+        "points": [
+          "Ley 18.250 lists integrantes de espectáculos públicos, artísticos o culturales as a non-resident admission category.",
+          "Carry the contract and the promoter’s invitation; the admission category is granted at the border.",
+          "The promoter withholds Uruguay’s non-resident tax (IRNR) on the performance fee.",
+          "Season-long runs or ongoing local work need temporary residence under the artist category."
+        ],
+        "crewNote": "Touring crew fall under the same non-resident show-member category; name technicians and tour staff in the promoter’s paperwork alongside the performers."
+      }
+    },
+    {
+      "id": "cr",
+      "name": "Costa Rica",
+      "sources": [
+        {
+          "label": "Reglamento de Extranjería: special category for artists and show members",
+          "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_articulo.aspx?nValor1=1&nValor2=72489&nValor3=140878&nValor5=130&param1=NRA"
+        },
+        {
+          "label": "Dirección General de Migración y Extranjería",
+          "url": "https://www.migracion.go.cr/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Get the artist permit approved before you fly",
+        "summary": "Costa Rica requires a foreign artist to hold an authorization under the special migration category for artists, athletes, and public show members before performing, and the border actively enforces it: artists have been refused entry at the airport for arriving as tourists without the permit. The Costa Rican event organizer files the application with the Dirección General de Migración y Extranjería, backed by the event contract.",
+        "points": [
+          "The artist permit is a special-category authorization under the migration law, requested through DGME.",
+          "The event organizer or their legal representative sponsors the filing with the contract and event details.",
+          "Migration police verify the authorization on arrival; entering as a tourist to play a paid show gets you turned back.",
+          "Visa-required nationalities must also hold the entry visa; the artist permit does not replace it."
+        ],
+        "crewNote": "The special category covers integrantes de espectáculos públicos, so crew and tour staff need to be covered by the same DGME filing as the performers."
+      }
+    },
+    {
+      "id": "pa",
+      "name": "Panama",
+      "sources": [
+        {
+          "label": "MITRADEL: temporary work permit for foreign artists",
+          "url": "https://www.mitradel.gob.pa/migracion-laboral2/permiso-de-trabajo-temporales/"
+        },
+        {
+          "label": "Servicio Nacional de Migración",
+          "url": "https://www.migracion.gob.pa/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "The promoter files for a temporary artist work permit",
+        "summary": "A paid performance in Panama needs a temporary work permit for foreign artists issued by the Ministry of Labour (MITRADEL), filed through a Panamanian lawyer by the hiring company ahead of the event. Panamanian rules also require national artists to be engaged to alternate with the foreign act, which the promoter handles inside the same paperwork. Entering as a tourist does not cover the performance.",
+        "points": [
+          "The employer or promoter files the MITRADEL artist work permit through a licensed Panamanian attorney.",
+          "Panamanian law requires local artists to be contracted to alternate with the foreign performers.",
+          "The permit must be lodged ahead of the show date; last-minute filings put the performance at risk.",
+          "Technicians and support staff use their own temporary work permit categories rather than tourist entry."
+        ],
+        "crewNote": "Crew are not folded into the artist permit; the promoter’s attorney should file technicians under their own temporary work permit category."
+      }
+    },
+    {
+      "id": "jp",
+      "name": "Japan",
+      "sources": [
+        {
+          "label": "Ministry of Foreign Affairs of Japan: Entertainer working visa",
+          "url": "https://www.mofa.go.jp/j_info/visit/visa/long/visa3.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid performances need Entertainer status",
+        "summary": "Temporary visitor status, which is what visa-waiver nationalities get for short stays, does not permit paid performances. Touring artists need Entertainer (興行) status of residence, which is built on a Certificate of Eligibility arranged by the Japanese promoter or inviting organization before the visa is issued. The same requirement covers accompanying tour staff; only properly documented unpaid promo can sometimes ride the visitor route.",
+        "points": [
+          "Entertainer status: the Japanese sponsor or promoter obtains a Certificate of Eligibility, then the visa is applied for at a consulate.",
+          "Non-performing members travelling with the act (tour managers, sound technicians) also need a CoE-based status; they are not covered as tourists.",
+          "Issued stay periods run from 15 days up to 3 years depending on the engagement.",
+          "Internationally well-known entertainers may have a streamlined application without a prior CoE; ask the consulate handling the case."
+        ],
+        "crewNote": "Per the Japanese consulates, accompanying staff such as tour managers and sound technicians must obtain the same CoE-based Entertainer visa as the performers; there is no crew exception."
+      },
+      "overrides": {
+        "jp": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        }
+      }
+    },
+    {
+      "id": "au",
+      "name": "Australia",
+      "sources": [
+        {
+          "label": "Home Affairs: Temporary Activity visa (subclass 408), entertainment",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/entertainment-activities"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Performers need a 408 Entertainment visa",
+        "summary": "Australia’s visitor options (Visitor visa, ETA, eVisitor) expressly exclude entertainment work, so the Temporary Activity visa (subclass 408) in the Entertainment stream is the standard door for touring artists and production staff. An Australian sponsor or supporting organization, usually the promoter, is part of the application.",
+        "points": [
+          "Subclass 408 (Entertainment) covers performers, production, and support staff for the engagement period.",
+          "The application relies on an approved Australian temporary activities sponsor or a supporting organization.",
+          "Visitor visas, ETA, and eVisitor all exclude paid performance.",
+          "Apply before travel; assessment times vary, so check the official page when planning."
+        ],
+        "crewNote": "Production and support staff are covered by the same 408 Entertainment stream, so crew should be folded into the same sponsored application as the artists where possible."
+      },
+      "overrides": {
+        "au": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        },
+        "nz": {
+          "verdict": "permit_free_gigs",
+          "headline": "Work rights on arrival for New Zealand citizens",
+          "summary": "New Zealand passport holders are granted a Special Category Visa (subclass 444) when they land in Australia, which permits living and working there, including paid performances, with no advance application. Character and health conditions apply, so check eligibility if there is history that could complicate entry.",
+          "points": [
+            "No advance application: the subclass 444 is issued on arrival.",
+            "It covers paid performances and work generally, not just the shows."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nz",
+      "name": "New Zealand",
+      "sources": [
+        {
+          "label": "Immigration New Zealand: Entertainers Work Visa",
+          "url": "https://www.immigration.govt.nz/work/requirements-for-work-visas/how-long-you-can-work-on-work-visas/how-long-you-can-stay-on-a-specific-purpose-work-visa/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Entertainers need a work visa, even for short tours",
+        "summary": "New Zealand requires performing artists, entertainers, and entertainment-industry crew to hold an Entertainers Work Visa (a Specific Purpose or Event work visa) for public or private performances. The NZ promoter, employer, or production company co-completes the application, and short engagements or accredited productions have streamlined paperwork.",
+        "points": [
+          "The Entertainers Work Visa covers performers, production crew, and support personnel for the engagement.",
+          "The promoter or employer completes the employer sections of the INZ application.",
+          "Engagements of 14 days or less, or work for accredited entertainment employers, skip the industry-referral step.",
+          "A visitor visa or NZeTA permits tourism only, not performing."
+        ],
+        "crewNote": "Crew are expressly covered by the Entertainers Work Visa, so include technicians and tour staff in the same round of applications rather than relying on visitor status."
+      },
+      "overrides": {
+        "nz": {
+          "verdict": "domestic",
+          "headline": "Home turf, no visa needed",
+          "summary": "A citizen performing at home has no immigration question to solve. This checker is for international legs: pick a different destination country to see what applies there.",
+          "points": []
+        },
+        "au": {
+          "verdict": "permit_free_gigs",
+          "headline": "Residence-class entry for Australian citizens",
+          "summary": "Australian citizens (and eligible Australian permanent residents) are generally granted a resident visa on arrival in New Zealand and can live and work there, including paid performances, without applying in advance.",
+          "points": [
+            "No advance application: residence is granted on arrival, subject to character requirements.",
+            "Covers work generally, so touring performances are included."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kr",
+      "name": "South Korea",
+      "sources": [
+        {
+          "label": "Korea Visa Portal: visa categories and applications",
+          "url": "https://www.visa.go.kr/"
+        },
+        {
+          "label": "Korea Immigration Service: status of stay overview",
+          "url": "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid shows need a sponsored entertainment status",
+        "summary": "Korea’s visa-waiver entry and K-ETA cover tourism only, never a paid performance. Short engagements use the C-4-5 short-term employee visa, which covers profit-making arts and entertainment work up to 90 days, while longer engagements use the E-6 entertainer status. A Korean inviting organization fronts the paperwork, and staged commercial performances typically also need a performance recommendation arranged for the show itself.",
+        "points": [
+          "C-4-5 covers profit-making arts, entertainment, and performance activities of 90 days or less.",
+          "E-6 is the entertainer status used for longer or repeated engagements.",
+          "Commercial stage performances usually require a performance recommendation obtained through the Korean organizer.",
+          "An inviting Korean entity is required; an individual artist cannot self-sponsor.",
+          "Visa-free entry and K-ETA never cover paid shows, regardless of passport."
+        ],
+        "crewNote": "Accompanying crew count as working in Korea too, so they travel on the same sponsored short-term or entertainer status rather than a tourist entry."
+      }
+    },
+    {
+      "id": "cn",
+      "name": "China",
+      "note": "mainland China; Hong Kong and Macau run separate immigration rules",
+      "sources": [
+        {
+          "label": "Beijing municipal government: short-term work tasks for foreigners",
+          "url": "https://english.beijing.gov.cn/mostrequested/residencepermit/employment/202005/t20200521_1904763.html"
+        },
+        {
+          "label": "Chinese Visa Application Service Center: work visa documents",
+          "url": "https://www.visaforchina.cn/PRG4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552384423442649110.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Every paid gig needs prior government approval",
+        "summary": "China treats commercial performances as regulated work: the show itself must be approved in advance by the Chinese cultural authority through a licensed local organizer, and each performer then enters on a short-term work (Z) visa. For engagements of 90 days or less the organizer obtains the commercial performance approval plus a short-term employment approval, and those documents back the visa application. Tourist and business visitor visas do not cover paid performances.",
+        "points": [
+          "A licensed Chinese performance agency or organizer files the commercial performance approval first.",
+          "Short engagements ride a Z visa backed by the cultural approval and a short-term employment approval.",
+          "Stays running past 30 days in-country typically add a residence permit step after arrival.",
+          "Group members are usually named in the approval documents, so the lineup should be settled before filing.",
+          "There is no visa-free or visitor route that covers a paid show."
+        ],
+        "crewNote": "Crew are normally named in the performance approval paperwork and travel on the same work-class visas as the artists."
+      }
+    },
+    {
+      "id": "hk",
+      "name": "Hong Kong",
+      "note": "separate immigration system from mainland China",
+      "sources": [
+        {
+          "label": "Immigration Department: STV scheme for short-term activities",
+          "url": "https://www.immd.gov.hk/eng/services/visas/stv.html"
+        },
+        {
+          "label": "Immigration Department: General Employment Policy",
+          "url": "https://www.immd.gov.hk/eng/services/visas/GEP.html"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Authorized hosts can cover paid gigs up to 14 days",
+        "summary": "Hong Kong bars visitors from any paid or unpaid work, but its facilitation scheme lets invited performers join designated arts, cultural, and creative-industry activities for up to 14 consecutive days per visit without an employment visa. The catch is the host: the event must run through an organization authorized under the scheme, so a typical commercial club date usually still needs an employment visa under the General Employment Policy. Confirm the route with the venue or promoter before counting on the exemption.",
+        "points": [
+          "The STV scheme covers designated short-term arts and creative-sector activities for up to 14 consecutive days per entry.",
+          "Remuneration is allowed under the scheme when an authorized host organization invites or sponsors you.",
+          "Performances outside the scheme need a locally sponsored employment visa under the General Employment Policy.",
+          "Plain visitor entry covers promo and meetings only; working a show on it is an offence."
+        ],
+        "crewNote": "Whether crew can use the scheme depends on the designated activity and the host; when in doubt, they belong on the same visa application as the artists."
+      }
+    },
+    {
+      "id": "tw",
+      "name": "Taiwan",
+      "sources": [
+        {
+          "label": "Workforce Development Agency: arts and performing arts permits",
+          "url": "https://ezworktaiwan.wda.gov.tw/cp.aspx?n=51E9B7281BC95077&s=154FC97F1986E13D"
+        },
+        {
+          "label": "EZ Work Taiwan: foreign professionals portal (English)",
+          "url": "https://ezworktaiwan.wda.gov.tw/en/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "A work permit is needed before any performance",
+        "summary": "Taiwan counts almost any service as work, paid or not, so a foreign artist cannot legally play even an unpaid show on a visa-free or visitor entry. The standard route is a work permit under the Employment Service Act, which the Taiwanese employer or organizer files with the Workforce Development Agency before the performance. Established artists can alternatively apply to the Ministry of Labor for their own arts work permit under the foreign professionals law.",
+        "points": [
+          "The employer or organizer files the permit application, and approval must arrive before the performance.",
+          "Concerts and venue shows fall under public performance work in the permit rules.",
+          "Even unpaid or improvised performances count as work under the Employment Service Act.",
+          "Qualified foreign artists can self-apply for an arts work permit without a local employer.",
+          "Visa-free entry covers tourism only; the permit is a separate labour approval."
+        ],
+        "crewNote": "Tour managers and technicians fall under the same broad definition of work, so they need their own permits or coverage in the organizer’s filing."
+      }
+    },
+    {
+      "id": "sg",
+      "name": "Singapore",
+      "sources": [
+        {
+          "label": "Ministry of Manpower: work pass exempt activities",
+          "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exempt-activities/eligible-activities"
+        },
+        {
+          "label": "Ministry of Manpower: notify MOM for an exemption",
+          "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exempt-activities/notify-mom-for-an-exemption"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Venue gigs can be work-pass exempt; clubs are not",
+        "summary": "Singapore’s Work Pass Exempt framework lets a visiting artist perform for pay without a work pass when the event is supported by the government or held at a public performance venue, which covers most theatres, concert halls, and festivals. You must be engaged before arrival, enter on the usual Short-Term Visit Pass, and notify the Ministry of Manpower online before performing; exempt work is capped at 90 days in a calendar year. Gigs in bars, clubs, lounges, and similar nightlife venues are excluded and need an actual work pass.",
+        "points": [
+          "Exempt performances are events supported by the government or a statutory board, or events at a public performance venue.",
+          "You must notify MOM after arrival and before the first performance; skipping it is an offence.",
+          "The exemption names key support staff alongside the artists.",
+          "Exempt activity is capped at 90 days of work in a calendar year.",
+          "Category 1 nightlife venues (bars, clubs, pubs, lounges) sit outside the exemption and need a work pass."
+        ],
+        "crewNote": "Key support staff are named in the exemption, so a sound engineer or tour manager working the show files the same MOM notification as the artists."
+      }
+    },
+    {
+      "id": "th",
+      "name": "Thailand",
+      "sources": [
+        {
+          "label": "Ministry of Labour: work permits for foreign workers",
+          "url": "https://www.mol.go.th/en/employee/work-permit"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: official Thai e-Visa portal",
+          "url": "https://www.thaievisa.go.th/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "A work permit is the default for any show",
+        "summary": "Thailand requires a work permit for performing, and even a single unpaid-looking gig counts as work under the labour law. A Thai employer or organizer files the permit with the Department of Employment, usually while you enter on a non-immigrant or other visa. A 15-day urgent-work notification route exists, but it is written for specific tasks such as government-supported festivals and concerts, so a standard commercial tour date should plan on a full work permit.",
+        "points": [
+          "The work permit is a labour approval filed by the Thai employer or organizer, separate from the visa used to enter.",
+          "Short urgent-work notifications cover listed activities only, including certain government-backed music festivals and concerts.",
+          "Entering visa-free or on a tourist visa does not change the requirement to hold a permit.",
+          "Performing without a permit risks fines and penalties for both the artist and the promoter."
+        ],
+        "crewNote": "Crew setting up, mixing, or backlining the show are working in Thailand too and belong in the same permit filing as the artists."
+      }
+    },
+    {
+      "id": "vn",
+      "name": "Vietnam",
+      "sources": [
+        {
+          "label": "Vietnam Immigration Department: official e-visa portal",
+          "url": "https://evisa.xuatnhapcanh.gov.vn/"
+        },
+        {
+          "label": "Ministry of Culture, Sports and Tourism: public service portal",
+          "url": "https://dichvucong.bvhttdl.gov.vn/"
+        },
+        {
+          "label": "Government of Vietnam: foreign artist performance approvals",
+          "url": "https://baochinhphu.vn/thu-tuc-cap-phep-to-chuc-bieu-dien-cho-nghe-si-nuoc-ngoai-102250923140746162.htm"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid shows need a work permit plus a show approval",
+        "summary": "Vietnam layers two approvals on top of the entry visa. The organizer needs a performance approval from the culture authorities covering the event and its foreign acts, and performing artists generally need a work permit or an official exemption confirmation through the labour authority; the common under-90-days exemption is aimed at managers, experts, and technical staff, not performers. The entry visa should match the working purpose, so a tourist e-visa is the wrong vehicle for a paid gig.",
+        "points": [
+          "The Vietnamese organizer files the performance approval with the culture authority for the show.",
+          "Performing artists typically need a work permit or a formal exemption confirmation before working.",
+          "The entry visa should match the working purpose; a tourist visa does not cover performing.",
+          "Paperwork runs through the local organizer, so responsibilities should be settled in the contract."
+        ],
+        "crewNote": "Technical crew and tour staff working the show need the same working-status paperwork as the artists, not tourist visas."
+      }
+    },
+    {
+      "id": "id",
+      "name": "Indonesia",
+      "sources": [
+        {
+          "label": "Directorate General of Immigration: eVisa portal, performer category",
+          "url": "https://evisa.imigrasi.go.id/front/faq/269e6ae8-8a27-4271-b45b-8091b420e489"
+        },
+        {
+          "label": "Directorate General of Immigration: music and art visa announcement",
+          "url": "https://www.imigrasi.go.id/siaran_pers/2023/11/14/siaran-pers-music-and-art-visa-visa-jenis-baru-yang-permudah-coldplay-konser-di-indonesia?lang=en-US"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "A dedicated performer e-visa covers paid gigs",
+        "summary": "Indonesia built a purpose-made visit visa for foreign performers: the C7 category, with C7A for artists and C7B for supporting crew. It lets you receive payment for performances without a full labour permit, and the Indonesian event organizer applies online with a guarantee letter and your contract. Ordinary visa-free or visa-on-arrival entry does not cover performing, so the C7 should be in hand before travel.",
+        "points": [
+          "C7A is the performer index and C7B covers the act’s supporting crew.",
+          "The event organizer or impresariat applies on the eVisa portal with a guarantee letter and the performance contract.",
+          "Remuneration for the performance is allowed, but no employment relationship with an Indonesian entity.",
+          "Visa-free entry and visa on arrival cover tourism only, not paid shows."
+        ],
+        "crewNote": "Crew travel on the C7B crew index, filed by the same event organizer in the same round of applications."
+      }
+    },
+    {
+      "id": "my",
+      "name": "Malaysia",
+      "sources": [
+        {
+          "label": "PUSPAL: foreign artiste performance guidelines",
+          "url": "https://portalpuspal.komunikasi.gov.my/garis-panduan-2/"
+        },
+        {
+          "label": "Immigration Department of Malaysia: Professional Visit Pass",
+          "url": "https://www.imi.gov.my/index.php/en/main-services/pass/professional-visitor-pass/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Shows run through PUSPAL and a sponsored pass",
+        "summary": "Any performance by a foreign artist in Malaysia needs advance clearance through PUSPAL, the one-stop agency under the Ministry of Communications that vets foreign artiste performances. A registered Malaysian organizer files the PUSPAL application, and approved artists then travel on a Professional Visit Pass, with a Visa with Reference where their nationality requires one. Applications must be filed while the artist is still outside Malaysia, and performing on a tourist entry is not permitted.",
+        "points": [
+          "PUSPAL approval for the performance comes first, and only registered Malaysian organizers can apply.",
+          "The artist then enters on a Professional Visit Pass, plus a Visa with Reference where required.",
+          "Applications must be filed before the artist enters Malaysia.",
+          "Foreign crew are declared in the same PUSPAL application as the artists."
+        ],
+        "crewNote": "PUSPAL guidelines treat foreign crew as part of the performance application, so technicians and tour staff are listed and approved together with the act."
+      }
+    },
+    {
+      "id": "ph",
+      "name": "Philippines",
+      "sources": [
+        {
+          "label": "Bureau of Immigration: Special Work Permit, artists and athletes",
+          "url": "https://immigration.gov.ph/services/special-work-permit-artists-and-athletes/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "The promoter files a Special Work Permit for the act",
+        "summary": "Foreign artists performing in concerts, musicals, or public performances need a Special Work Permit from the Bureau of Immigration, filed by the Philippine promoter or organizer as petitioner. The permit is built for short engagements and expressly covers the production staff and crew travelling with the act. It must be lodged before the event date, so the paperwork is worth pushing as soon as contracts are signed.",
+        "points": [
+          "The Special Work Permit covers paid performances for an initial period, extendable to a defined maximum.",
+          "The Philippine promoter or organizer files as petitioner; the artist does not self-apply.",
+          "The permit expressly includes members of the production staff and crew.",
+          "Concert filings typically need endorsements from local musicians’ and composers’ organizations.",
+          "Performing without the permit risks removal and a Bureau of Immigration blacklist for everyone involved."
+        ],
+        "crewNote": "The permit order names production staff and crew explicitly, so sound engineers and tour managers go on the same petition rather than a tourist entry."
+      }
+    },
+    {
+      "id": "in",
+      "name": "India",
+      "sources": [
+        {
+          "label": "Ministry of Home Affairs: visa regime",
+          "url": "https://www.mha.gov.in/en/foreigndivision/visa"
+        },
+        {
+          "label": "Consulate General of India: Business visa for short-term paid performances",
+          "url": "https://cgimilan.gov.in/page/business-visa/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Short paid gigs ride a Business visa",
+        "summary": "India routes short-term paid performances through a Business visa rather than an employment visa; the visa regime includes a category specifically for foreign nationals taking part in cultural or commercial performances and concerts. An invitation letter and registration details from the Indian partner or organization support the application. Regular or contract engagements, such as a hotel residency, step up to an Employment visa instead.",
+        "points": [
+          "A Business visa in the performance category covers short-term remunerated shows and concerts.",
+          "The Indian organizer supplies the invitation letter and its registration details for the visa file.",
+          "Tourist visas do not cover remunerated performances.",
+          "Long-term or contract-based engagements, such as a residency, need an Employment visa.",
+          "Charitable or unpaid performances use a different visa class, so the stated purpose matters."
+        ],
+        "crewNote": "Crew travelling with the act are typically documented on the same business-visa route under the Indian partner’s invitation."
+      }
+    },
+    {
+      "id": "ae",
+      "name": "United Arab Emirates",
+      "sources": [
+        {
+          "label": "UAE government portal: work permits (MOHRE)",
+          "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits"
+        },
+        {
+          "label": "ICP: visit visa categories including events and entertainment",
+          "url": "https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-port-security-adds-four-new-visit-visa-categories-and-updates-conditions-and-durations-of-existing-visas/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid gigs route through a sponsor-arranged work permit",
+        "summary": "Tourist and visit entry does not cover paid performances in the UAE. A paid show typically needs two layers handled by the local side: a MOHRE work permit (the mission or temporary permit is the usual fit for short engagements) and the emirate’s event or entertainment permit, which in Dubai and Abu Dhabi is arranged by the promoter, venue, or a licensed entertainment entity. ICP’s newer visit categories cover attending events for leisure, not performing for pay.",
+        "points": [
+          "UAE labour law makes it illegal to work, including paid performing, without a valid work permit issued by MOHRE.",
+          "The mission work permit is the usual fit for a one-off gig: a UAE establishment brings the artist in for a specific temporary job.",
+          "The promoter or venue also secures the event permit from the emirate’s tourism or culture authority, so Dubai and Abu Dhabi dates carry local licensing on top of immigration.",
+          "Visit and events visas issued through ICP are for attending festivals and events, not for being the paid act.",
+          "GCC nationals work under different rules; for everyone else the paperwork is promoter-led and cannot be self-arranged at the border."
+        ],
+        "crewNote": "Crew and technicians working the show need to be covered by the same sponsor-arranged permits; a tourist or visit entry does not cover production work."
+      }
+    },
+    {
+      "id": "sa",
+      "name": "Saudi Arabia",
+      "sources": [
+        {
+          "label": "Saudi Ministry of Foreign Affairs: visa services portal",
+          "url": "https://visa.mofa.gov.sa/"
+        },
+        {
+          "label": "Saudi eVisa portal (official)",
+          "url": "https://visa.visitsaudi.com/"
+        },
+        {
+          "label": "General Entertainment Authority: regulations",
+          "url": "https://gea.gov.sa/en/entertainment-sector/regulations/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Performing is licensed work, not covered by the tourist eVisa",
+        "summary": "Saudi Arabia’s tourist eVisa lets eligible nationalities attend concerts and events, but it does not authorize performing for pay. A paid show typically runs through a Saudi-licensed organizer: the General Entertainment Authority licenses the performance itself, and the artist’s stay is tied to a sponsored work or event visa arranged by the local side. Visa-required nationalities follow the same sponsored framework through consular visas.",
+        "points": [
+          "The GEA licenses entertainment events and artist appearances, so commercial performances carry a licensing layer beyond immigration.",
+          "Short paid engagements typically use a temporary work visa or event-linked entry sponsored by the Saudi organizer.",
+          "Eligible passports (the US, UK, EU and others) can get the tourist eVisa to attend shows; performing needs the sponsored route.",
+          "Working on a tourist or business visit visa risks fines and removal; the promoter files the paperwork inside the Kingdom."
+        ],
+        "crewNote": "Production crew should be covered under the organizer’s licensing and sponsored visas alongside the artists, not on tourist eVisas."
+      }
+    },
+    {
+      "id": "qa",
+      "name": "Qatar",
+      "sources": [
+        {
+          "label": "Ministry of Interior: Expatriates Affairs (visas and permits)",
+          "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/expatriatesaffairs"
+        },
+        {
+          "label": "Qatar Tourism: visas and entry",
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/visas"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid performances need a sponsor-arranged work permit",
+        "summary": "Qatar requires a work permit under a local sponsor for any remunerated activity, and a paid performance is no exception. The Qatari promoter or venue acts as sponsor and arranges the authorization with the Ministry of Interior and labour authorities before the artist performs. Visa-free or visa-on-arrival entry, which many Western passports get for tourism, covers attending events only.",
+        "points": [
+          "Any paid work requires a valid work permit under a Qatar-registered sponsor.",
+          "The sponsor, usually the promoter or venue, files the permit; there is no self-serve artist visa.",
+          "Visa-free and visit-visa entry covers meetings, promo and attending events, not paid shows.",
+          "Short engagements still follow the sponsor route; Qatar has no permit-free performance exemption."
+        ],
+        "crewNote": "Technical crew working the show should be covered under the same sponsor’s permits as the performers."
+      }
+    },
+    {
+      "id": "il",
+      "name": "Israel",
+      "sources": [
+        {
+          "label": "Population and Immigration Authority: visa types",
+          "url": "https://israel-entry.piba.gov.il/visa-option/"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: work visa application",
+          "url": "https://embassies.gov.il/los-angeles/en/services/foreign-citizens/application-work-visa-israel"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Officially a B/1 work visa for paid gigs",
+        "summary": "The official position is that performing for pay is work: tourist status (B/2, or the ETA-IL authorization used by visa-exempt passports) does not permit it. Performing artists invited to Israel are listed under the work-visa route, where the Israeli promoter or host files with the Population and Immigration Authority, approval is sent to a consulate, and the B/1 work visa is issued. Some short artist engagements are processed as a specially authorized visitor visa on a Ministry of Culture recommendation, but that is still advance clearance rather than something to rely on at the border.",
+        "points": [
+          "The Israeli host applies to the Population and Immigration Authority inside Israel; the consular visa follows that approval.",
+          "B/2 tourist status and ETA-IL cover tourism and meetings only; a paid gig needs the authorized route.",
+          "Very short engagements are sometimes issued an authorized B/2 after a Ministry of Culture and Sports recommendation, handled by the promoter.",
+          "Acts have historically entered as tourists, but playing a paid show on that status risks refusal of entry or removal."
+        ],
+        "crewNote": "Crew and technicians should be included in the promoter’s authority application; tourist entry does not cover working the shows."
+      }
+    },
+    {
+      "id": "tr",
+      "name": "Turkey",
+      "sources": [
+        {
+          "label": "Ministry of Foreign Affairs: visa types",
+          "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+        },
+        {
+          "label": "Official Turkish e-Visa portal",
+          "url": "https://www.evisa.gov.tr/en/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "conditional_entry",
+        "headline": "Short cultural gigs usually skip the work permit",
+        "summary": "Turkey splits performing by length and route: the visa list includes a cultural-artistic activity category under tourist and business entry, and short artistic engagements, typically up to one month, are exempt from the work-permit requirement. Longer or employed engagements use the working visa for assigned artists, backed by a Ministry of Labour work permit that a Turkish employer obtains. Many touring passports enter visa-free or on the e-Visa, which covers the stay while the cultural-activity category covers the gig.",
+        "points": [
+          "Up to about one month: cultural and artistic activities are generally treated as work-permit exempt, so festival slots and one-off gigs ride the visitor route.",
+          "Longer engagements or an employment relationship: the working visa for assigned artists plus a Ministry of Labour work permit applies.",
+          "Entry status still matters: visa-exempt passports enter directly, while others use the official e-Visa or a consular visa.",
+          "Larger commercial productions may still route through organizer-arranged permits, so confirm with the promoter on borderline engagements."
+        ],
+        "crewNote": "Crew are usually folded into the same cultural-activity treatment on short engagements; technicians on longer or employed runs need the same work permits as the artists."
+      }
+    },
+    {
+      "id": "za",
+      "name": "South Africa",
+      "sources": [
+        {
+          "label": "Department of Home Affairs ETA FAQ: Section 11(2) authorization",
+          "url": "https://eta.dha.gov.za/faq"
+        },
+        {
+          "label": "DIRCO: Section 11(2) visitor visa requirements",
+          "url": "https://dirco.gov.za/ottawa/section-11-2-visa/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Performing needs a visitor visa with work authorization",
+        "summary": "South Africa treats a paid performance as work regardless of length: the Department of Home Affairs issues a section 11(2) visitor’s visa, a short-term authorization to work tied to a specific engagement, to people in the entertainment industry travelling through to perform. Visa-exempt nationalities can enter as tourists without applying in advance, but that status does not cover the gig; the 11(2) authorization is applied for at a South African mission before travel.",
+        "points": [
+          "Section 11(2) is a visitor’s visa endorsed with authorization to conduct work, limited to a specific engagement and up to 90 days.",
+          "The application relies on invitation letters from both the foreign act and the registered South African host or promoter.",
+          "Performing on any stage without the authorization is an offence under the Immigration Act, per Home Affairs.",
+          "Tourist or visa-exempt entry, and the new ETA, do not permit work; the endorsement must be in place before performing."
+        ],
+        "crewNote": "Crew working the shows need the same 11(2) authorization; the host letters should name the travelling team, not just the performers."
+      }
+    },
+    {
+      "id": "ma",
+      "name": "Morocco",
+      "sources": [
+        {
+          "label": "Consular portal of Morocco (Ministry of Foreign Affairs)",
+          "url": "https://www.consulat.ma/en"
+        },
+        {
+          "label": "Accès Maroc: official e-visa platform",
+          "url": "https://www.acces-maroc.ma/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Any paid activity needs prior work authorization",
+        "summary": "Morocco requires authorization for remunerated work even of short duration, and that covers paid performances. The Moroccan employer or promoter obtains it through the Ministry of Labour’s foreign-contract process or the short-term work authorization for brief engagements, and the artist’s stay then follows the visa or registration steps on the consular portal. Tourist entry, which many passports get visa-free for up to three months, does not cover performing for pay.",
+        "points": [
+          "Remunerated activity requires a work authorization sponsored by a Moroccan entity; there is no performer exemption.",
+          "Short engagements use the short-term work authorization, while longer or employed work uses the foreign employment contract validated by the Ministry of Labour.",
+          "Visa-exempt nationalities can visit for up to about three months for tourism, but a paid show needs the authorization regardless of entry status.",
+          "The sponsor handles the application inside Morocco; nothing can be arranged at the border."
+        ],
+        "crewNote": "Crew and technicians should be covered under the promoter’s authorization; tourist entry does not cover working the production."
+      }
+    },
+    {
+      "id": "ke",
+      "name": "Kenya",
+      "sources": [
+        {
+          "label": "Directorate of Immigration Services: Special Pass",
+          "url": "https://immigration.go.ke/kenya-special-pass/"
+        },
+        {
+          "label": "Official Kenya eTA portal",
+          "url": "https://www.etakenya.go.ke/"
+        }
+      ],
+      "defaultRule": {
+        "verdict": "work_authorization",
+        "headline": "Paid performances run on the Special Pass",
+        "summary": "Kenya requires a work pass for performing, whether paid or unpaid: the Special Pass, issued by the Directorate of Immigration Services, covers foreigners temporarily conducting a business, trade or profession, which is the category Kenyan missions point performers to for short engagements. The application runs through the Kenyan host organization, and the eTA that replaced visas for most visitors authorizes the journey only, not work.",
+        "points": [
+          "The Special Pass covers short professional engagements, including performances, for a limited stay.",
+          "The application uses Form 32 with a cover letter from the Kenyan organization hosting the engagement.",
+          "Kenya now uses an eTA instead of visas for most travellers; it permits travel only and does not allow performing.",
+          "Playing a paid show without a pass risks enforcement at the venue or at exit."
+        ],
+        "crewNote": "Crew should be covered under the same Special Pass applications as the artists; an eTA alone does not authorize production work."
+      }
+    }
+  ]
+}

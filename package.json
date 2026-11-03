@@ -1,0 +1,53 @@
+{
+  "name": "@tourproapp/touring-visa-rules",
+  "version": "0.1.0",
+  "description": "Visa and work-permit rules for touring artists and crew, across 58 destinations, with official sources. Extracted from TourPro's visa checker.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "visa",
+    "work-permit",
+    "touring",
+    "musicians",
+    "artists",
+    "immigration",
+    "travel",
+    "dataset"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./data/destinations.json": "./data/destinations.json",
+    "./data/groups.json": "./data/groups.json",
+    "./data/citizenships.json": "./data/citizenships.json"
+  },
+  "files": [
+    "dist",
+    "data",
+    "src"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --format=esm --outfile=dist/index.js && tsc -p tsconfig.json",
+    "build:data": "node scripts/build-data.mjs",
+    "test": "npm run build && npm run build:data && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tourproapp/touring-visa-rules"
+  },
+  "homepage": "https://www.tourpro.app/tools/visa-checker",
+  "bugs": "https://github.com/tourproapp/touring-visa-rules/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}

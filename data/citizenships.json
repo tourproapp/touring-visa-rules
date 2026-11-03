@@ -1,0 +1,37 @@
+{
+  "lastReviewed": "2026-11-02",
+  "data": [
+    {
+      "id": "us",
+      "label": "United States"
+    },
+    {
+      "id": "uk",
+      "label": "United Kingdom"
+    },
+    {
+      "id": "eu",
+      "label": "EU / Schengen country"
+    },
+    {
+      "id": "ca",
+      "label": "Canada"
+    },
+    {
+      "id": "au",
+      "label": "Australia"
+    },
+    {
+      "id": "nz",
+      "label": "New Zealand"
+    },
+    {
+      "id": "jp",
+      "label": "Japan"
+    },
+    {
+      "id": "other",
+      "label": "Another passport"
+    }
+  ]
+}

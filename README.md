@@ -56,6 +56,12 @@ This data is re-verified against the official sources quarterly.
 
 Corrections and new destinations are welcome as PRs - include the official source link that backs the change.
 
+## Releasing
+
+Releases publish through `.github/workflows/publish.yml` when a GitHub release is published. The release tag must be `vX.Y.Z` and match `package.json`.
+
+npm trusted publishing can only be configured after the package exists on npm. Publish the first version manually with an account in the `@tourproapp` npm org, then configure the GitHub Actions trusted publisher for this repository and workflow in the npm package settings.
+
 ## Source
 
 Maintained by [TourPro](https://tourpro.app), tour management software for live music. The upstream copy lives in the TourPro monorepo and is synced here on release.
